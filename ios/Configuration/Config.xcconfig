@@ -1,0 +1,7 @@
+TEAM_ID=
+
+PRODUCT_NAME=AdvancedKotlinNativeIntegration
+PRODUCT_BUNDLE_IDENTIFIER=com.tadeaskriz.akni.AdvancedKotlinNativeIntegration$(TEAM_ID)
+
+CURRENT_PROJECT_VERSION=1
+MARKETING_VERSION=1.0
