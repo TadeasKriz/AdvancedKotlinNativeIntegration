@@ -11,14 +11,18 @@ kotlin {
         iosTarget.binaries.framework {
             baseName = "SharedKit"
             isStatic = false
+
+            export(project(":kmp-a"))
+            export(project(":kmp-b"))
+            export(project(":kmp-c"))
         }
     }
     
     sourceSets {
         commonMain.dependencies {
-            implementation(project(":kmp-a"))
-            implementation(project(":kmp-b"))
-            implementation(project(":kmp-c"))
+            api(project(":kmp-a"))
+            api(project(":kmp-b"))
+            api(project(":kmp-c"))
         }
     }
 }

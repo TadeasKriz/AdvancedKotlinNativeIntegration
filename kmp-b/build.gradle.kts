@@ -5,8 +5,17 @@ plugins {
 group = "com.tadeaskriz.akni"
 
 kotlin {
-    iosArm64()
-    iosSimulatorArm64()
+    listOf(
+        iosArm64(),
+        iosSimulatorArm64()
+    ).forEach { iosTarget ->
+        iosTarget.binaries.framework {
+            baseName = "SharedKit"
+            isStatic = false
+
+            export(project(":kmp-c"))
+        }
+    }
 
     sourceSets {
         commonMain.dependencies {

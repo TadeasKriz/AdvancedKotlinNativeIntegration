@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1836ADC82FBE6966001E61A6 /* NativeC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18CD80762FBB69F700BB9435 /* NativeC.framework */; };
+		1836ADCD2FBE6971001E61A6 /* NativeC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18CD80762FBB69F700BB9435 /* NativeC.framework */; };
 		18CD805B2FBB69D600BB9435 /* NativeA.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18CD80552FBB69D600BB9435 /* NativeA.framework */; };
 		18CD805D2FBB69D600BB9435 /* NativeA.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 18CD80552FBB69D600BB9435 /* NativeA.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		18CD806C2FBB69E000BB9435 /* NativeB.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18CD80662FBB69E000BB9435 /* NativeB.framework */; };
@@ -16,6 +18,20 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		1836ADCA2FBE6966001E61A6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6DCE870AC00F72098710E0CC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 18CD80752FBB69F700BB9435;
+			remoteInfo = NativeC;
+		};
+		1836ADCF2FBE6971001E61A6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6DCE870AC00F72098710E0CC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 18CD80752FBB69F700BB9435;
+			remoteInfo = NativeC;
+		};
 		18CD80592FBB69D600BB9435 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 6DCE870AC00F72098710E0CC /* Project object */;
@@ -108,6 +124,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1836ADC82FBE6966001E61A6 /* NativeC.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -115,6 +132,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1836ADCD2FBE6971001E61A6 /* NativeC.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -146,8 +164,16 @@
 				18CD80562FBB69D600BB9435 /* NativeA */,
 				18CD80672FBB69E000BB9435 /* NativeB */,
 				18CD80772FBB69F700BB9435 /* NativeC */,
+				1836ADC72FBE6966001E61A6 /* Frameworks */,
 				870C923C4404850B71661992 /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		1836ADC72FBE6966001E61A6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		870C923C4404850B71661992 /* Products */ = {
@@ -201,6 +227,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				1836ADCB2FBE6966001E61A6 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				18CD80562FBB69D600BB9435 /* NativeA */,
@@ -225,6 +252,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				1836ADD02FBE6971001E61A6 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				18CD80672FBB69E000BB9435 /* NativeB */,
@@ -381,7 +409,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "cd \"../kmp-c/export\"\n\n./gradlew \":${KMP_GRADLE_TASK}\"\n";
+			shellScript = "cd \"..\"\n\n./gradlew \":kmp-c:${KMP_GRADLE_TASK}\"\n";
 		};
 		18CD80822FBBC54200BB9435 /* Build Kotlin Multiplatform (kmp-b) */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -399,7 +427,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "cd \"../kmp-b/export\"\n\n./gradlew \":${KMP_GRADLE_TASK}\"\n";
+			shellScript = "cd \"..\"\n\n./gradlew \":kmp-b:${KMP_GRADLE_TASK}\"\n";
 		};
 		18CD80832FBBC56700BB9435 /* Build Kotlin Multiplatform (kmp-a) */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -417,7 +445,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "cd \"../kmp-a/export\"\n\n./gradlew \":${KMP_GRADLE_TASK}\"\n";
+			shellScript = "cd \"..\"\n\n./gradlew \":kmp-a:${KMP_GRADLE_TASK}\"\n";
 		};
 		98AC2428AB839C6B4AF1486A /* Compile Kotlin Framework */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -472,6 +500,16 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		1836ADCB2FBE6966001E61A6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 18CD80752FBB69F700BB9435 /* NativeC */;
+			targetProxy = 1836ADCA2FBE6966001E61A6 /* PBXContainerItemProxy */;
+		};
+		1836ADD02FBE6971001E61A6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 18CD80752FBB69F700BB9435 /* NativeC */;
+			targetProxy = 1836ADCF2FBE6971001E61A6 /* PBXContainerItemProxy */;
+		};
 		18CD805A2FBB69D600BB9435 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 18CD80542FBB69D600BB9435 /* NativeA */;
@@ -867,7 +905,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
-				KMP_FRAMEWORK_PARENT_PATH = "$(SRCROOT)/../$(KMP_MODULE)/export/build/bin/$(KMP_FRAMEWORK_SUBDIRECTORY)";
+				KMP_FRAMEWORK_PARENT_PATH = "$(SRCROOT)/../$(KMP_MODULE)/build/bin/$(KMP_FRAMEWORK_SUBDIRECTORY)";
 				KMP_FRAMEWORK_PATH = "$(KMP_FRAMEWORK_PARENT_PATH)/SharedKit.framework";
 				KMP_FRAMEWORK_SUBDIRECTORY = "";
 				"KMP_FRAMEWORK_SUBDIRECTORY[sdk=iphoneos*]" = iosArm64/releaseFramework;
@@ -939,7 +977,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
-				KMP_FRAMEWORK_PARENT_PATH = "$(SRCROOT)/../$(KMP_MODULE)/export/build/bin/$(KMP_FRAMEWORK_SUBDIRECTORY)";
+				KMP_FRAMEWORK_PARENT_PATH = "$(SRCROOT)/../$(KMP_MODULE)/build/bin/$(KMP_FRAMEWORK_SUBDIRECTORY)";
 				KMP_FRAMEWORK_PATH = "$(KMP_FRAMEWORK_PARENT_PATH)/SharedKit.framework";
 				KMP_FRAMEWORK_SUBDIRECTORY = "";
 				"KMP_FRAMEWORK_SUBDIRECTORY[sdk=iphoneos*]" = iosArm64/debugFramework;
