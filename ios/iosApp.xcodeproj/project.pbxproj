@@ -7,6 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1836ADE52FBE6D25001E61A6 /* NativeC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18CD80762FBB69F700BB9435 /* NativeC.framework */; };
+		1836ADEA2FBE6D2F001E61A6 /* NativeC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18CD80762FBB69F700BB9435 /* NativeC.framework */; };
 		18CD805B2FBB69D600BB9435 /* NativeA.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18CD80552FBB69D600BB9435 /* NativeA.framework */; };
 		18CD805D2FBB69D600BB9435 /* NativeA.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 18CD80552FBB69D600BB9435 /* NativeA.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		18CD806C2FBB69E000BB9435 /* NativeB.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18CD80662FBB69E000BB9435 /* NativeB.framework */; };
@@ -16,6 +18,20 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		1836ADE72FBE6D25001E61A6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6DCE870AC00F72098710E0CC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 18CD80752FBB69F700BB9435;
+			remoteInfo = NativeC;
+		};
+		1836ADEC2FBE6D2F001E61A6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6DCE870AC00F72098710E0CC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 18CD80752FBB69F700BB9435;
+			remoteInfo = NativeC;
+		};
 		18CD80592FBB69D600BB9435 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 6DCE870AC00F72098710E0CC /* Project object */;
@@ -108,6 +124,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1836ADEA2FBE6D2F001E61A6 /* NativeC.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -115,6 +132,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				1836ADE52FBE6D25001E61A6 /* NativeC.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -146,8 +164,16 @@
 				18CD80562FBB69D600BB9435 /* NativeA */,
 				18CD80672FBB69E000BB9435 /* NativeB */,
 				18CD80772FBB69F700BB9435 /* NativeC */,
+				1836ADE42FBE6D25001E61A6 /* Frameworks */,
 				870C923C4404850B71661992 /* Products */,
 			);
+			sourceTree = "<group>";
+		};
+		1836ADE42FBE6D25001E61A6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 		870C923C4404850B71661992 /* Products */ = {
@@ -201,6 +227,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				1836ADED2FBE6D2F001E61A6 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				18CD80562FBB69D600BB9435 /* NativeA */,
@@ -225,6 +252,7 @@
 			buildRules = (
 			);
 			dependencies = (
+				1836ADE82FBE6D25001E61A6 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				18CD80672FBB69E000BB9435 /* NativeB */,
@@ -472,6 +500,16 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		1836ADE82FBE6D25001E61A6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 18CD80752FBB69F700BB9435 /* NativeC */;
+			targetProxy = 1836ADE72FBE6D25001E61A6 /* PBXContainerItemProxy */;
+		};
+		1836ADED2FBE6D2F001E61A6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 18CD80752FBB69F700BB9435 /* NativeC */;
+			targetProxy = 1836ADEC2FBE6D2F001E61A6 /* PBXContainerItemProxy */;
+		};
 		18CD805A2FBB69D600BB9435 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 18CD80542FBB69D600BB9435 /* NativeA */;
